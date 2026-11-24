@@ -59,6 +59,10 @@ The goal is to provide a structured, continuously updated overview of the fields
 ## Selected Publications
 Notation: * corresponding author (as marked in author list). [[Full list]](https://scholar.google.com/citations?user=zmkdR04AAAAJ&hl=en)
 
+- <a class="venue venue--preprint" href="https://arxiv.org/abs/2611.30932"><span>Preprint</span><span>2026</span></a> **Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills**
+  - **Kaixuan Li**, Wenbo Guo, Sen Chen, and Yang Liu
+  - *Preprint*, 2026 · [arXiv](https://arxiv.org/abs/2611.30932)
+
 - <a class="venue venue--preprint" href="https://arxiv.org/abs/2609.33547"><span>Preprint</span><span>2026</span></a> **Neuro-Symbolic Indirect-Call Analysis under Opaque Pointers**
   - **Kaixuan Li**, Bozhi Wu, Jian Zhang, Peixin Wang, Ting Su, and Yang Liu
   - *Preprint*, 2026 · [arXiv](https://arxiv.org/abs/2609.33547) · [Webpage](https://marklee131.github.io/Facet/)
@@ -107,10 +111,6 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
   - **Kaixuan Li**, Jian Zhang, Chong Wang, Sen Chen, Zong Cao, Min Zhang, and Yang Liu
   - *ACM International Conference on the Foundations of Software Engineering (FSE)*, 2026 · [DOI](https://doi.org/10.1145/3797065) · [PDF](./papers/FSE26_GadgetHunter.pdf) · [Webpage](https://marklee131.github.io/GadgetHunter/)
 
-- <a class="venue" href="https://doi.org/10.1109/TSE.2026.3678424"><span>TSE</span><span>2026</span></a> **DeepFWI: Identifying Bug-Sensitive Warnings with Multi-Modal Code-Warning Semantics**
-  - Han Liu, Jian Zhang, Cen Zhang, Xiaohan Zhang, **Kaixuan Li**, Sen Chen, Shang-Wei Lin, Yixiang Chen, Xinghua Li, and Yang Liu
-  - *IEEE Transactions on Software Engineering (TSE)*, 2026 (Early Access, pp. 1-17) · [DOI](https://doi.org/10.1109/TSE.2026.3678424)
-
 - <a class="venue" href="https://doi.org/10.1145/3744916.3773233"><span>ICSE</span><span>2026</span></a> **Minimizing Breaking Changes and Redundancy in Mitigating Technical Lag for Java Projects**
   - Rui Lu, Lyuye Zhang, **Kaixuan Li**\*, Min Zhang, and Yixiang Chen
   - *ACM/IEEE International Conference on Software Engineering (ICSE)*, 2026 · [DOI](https://doi.org/10.1145/3744916.3773233) · [arXiv](https://arxiv.org/abs/2511.06762)
@@ -123,18 +123,10 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
   - Kairan Sun, Zhengzi Xu, **Kaixuan Li**, Lyuye Zhang, Yebo Feng, Daoyuan Wu, and Yang Liu
   - *ACM/IEEE International Conference on Automated Software Engineering (ASE)*, 2025 · [DOI](https://doi.org/10.1109/ASE63991.2025.00013) · [PDF](./papers/ASE25_PoCShift.pdf)
 
-- <a class="venue" href="https://doi.org/10.1109/ASE63991.2025.00017"><span>ASE</span><span>2025</span></a> **FaultSeeker: LLM-Empowered Framework for Blockchain Transaction Fault Localization**
-  - Kairan Sun, Zhengzi Xu, **Kaixuan Li**, Lyuye Zhang, Yuqiang Sun, Liwei Tan, and Yang Liu
-  - *ACM/IEEE International Conference on Automated Software Engineering (ASE)*, 2025 · [DOI](https://doi.org/10.1109/ASE63991.2025.00017)
-
 - <a class="venue" href="https://doi.org/10.1109/TSE.2025.3590108"><span>TSE</span><span>2025</span></a> **ACFix: Guiding LLMs With Mined Common RBAC Practices for Context-Aware Repair of Access Control Vulnerabilities in Smart Contracts**
   - Lyuye Zhang, **Kaixuan Li**, Kairan Sun, Daoyuan Wu, Ye Liu, Haoye Tian, and Yang Liu
   - *IEEE Transactions on Software Engineering (TSE)*, vol. 51, no. 9, pp. 2512-2532, 2025 · [DOI](https://doi.org/10.1109/TSE.2025.3590108) · [arXiv](https://arxiv.org/abs/2403.06838)
   - ✨ *Invited to the [ICSE 2026 Journal-First track](https://conf.researchr.org/track/icse-2026/icse-2026-journal-first-papers).*
-
-- <a class="venue" href="https://doi.org/10.1109/TSE.2024.3488041"><span>TSE</span><span>2024</span></a> **A Comprehensive Study on Static Application Security Testing (SAST) Tools for Android**
-  - Jingyun Zhu, **Kaixuan Li**, Sen Chen, Lingling Fan, Junjie Wang, and Xiaofei Xie
-  - *IEEE Transactions on Software Engineering (TSE)*, 2024 · [DOI](https://doi.org/10.1109/TSE.2024.3488041) · [arXiv](https://arxiv.org/abs/2410.20740)
 
 - <a class="venue" href="https://doi.org/10.1145/3650212.3680305"><span>ISSTA</span><span>2024</span></a> **PatchFinder: A Two-Phase Approach to Security Patch Tracing for Disclosed Vulnerabilities in Open-Source Software**
   - **Kaixuan Li**, Jian Zhang, Sen Chen, Han Liu, Yang Liu, and Yixiang Chen
@@ -152,10 +144,6 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
   - **Kaixuan Li**, Yue Xue, Sen Chen, Han Liu, Kairan Sun, Ming Hu, Haijun Wang, Yang Liu, and Yixiang Chen
   - *ACM International Conference on the Foundations of Software Engineering (FSE)*, 2024 · [DOI](https://doi.org/10.1145/3660772)
   - ✨ <a href="https://2024.esec-fse.org/info/awards" class="award">ACM SIGSOFT Distinguished Paper Award</a>
-
-- <a class="venue" href="https://doi.org/10.1145/3611643.3616270"><span>FSE</span><span>2023</span></a> **Demystifying the Composition and Code Reuse in Solidity Smart Contracts**
-  - Kairan Sun, Zhengzi Xu, Chengwei Liu, **Kaixuan Li**, and Yang Liu
-  - *ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)*, 2023 · [DOI](https://doi.org/10.1145/3611643.3616270)
 
 - <a class="venue" href="https://doi.org/10.1145/3611643.3616262"><span>FSE</span><span>2023</span></a> **Comparison and Evaluation on Static Application Security Testing (SAST) Tools for Java**
   - **Kaixuan Li**, Sen Chen, Lingling Fan, Ruitao Feng, Han Liu, Chengwei Liu, Yang Liu, and Yixiang Chen
