@@ -25,6 +25,9 @@ His research focuses on Software Quality Analysis and Assurance, in particular c
 
 ## News
 
+* <span class="news-date">2026.12</span> I gave a talk on neuro-symbolic indirect-call analysis at the [Singapore Programming Languages Summit 2026](https://sg-pl-summit.github.io/) at A\*STAR, Singapore.
+* <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of MSR 2027 (Mining Challenge). Welcome to submit your papers.
+* <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of ISSTA 2027 (Research Papers). Welcome to submit your papers.
 * <span class="news-date">2026.10</span> I was invited to serve on the Program Committee of ICSE 2027 (SEIP Track). Welcome to submit your papers.
 * <span class="news-date">2026.09</span> Our work on enhancing vulnerability PoC reports from multiple sources was accepted at IEEE TIFS.
 * <span class="news-date">2026.09</span> Our ISSTA 2026 paper on evidence-based C/C++ binary third-party library detection received an ACM SIGSOFT Distinguished Paper Award.
@@ -179,10 +182,10 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 
 ### Program Committee Member
 
-- **2027**: [USENIX Security](https://www.usenix.org/conference/usenixsecurity27) · [ICSE](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee) Research Track · [ICSE SEIP](https://conf.researchr.org/committee/icse-2027/icse-2027-seip-program-committee) · [FSE](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee) Research Track
-- **2026**: [ICSE](https://conf.researchr.org/committee/icse-2026/icse-2026-research-track-research-track) Research Track · [ICSE SEIP](https://conf.researchr.org/committee/icse-2026/icse-2026-software-engineering-in-practice-software-engineering-in-practice) · [FSE](https://conf.researchr.org/committee/fse-2026/fse-2026-research-papers-program-committee) Research Track · [PLDI](https://pldi26.sigplan.org/committee/pldi-2026-src-program-committee) Student Research Competition
-- **2025**: [ICSE](https://conf.researchr.org/committee/icse-2025/icse-2025-shadow-research-track-program-committee-shadow-pc) Shadow PC, Research Track · [PLDI](https://pldi25.sigplan.org/committee/pldi-2025-pldi-research-artifacts-artifact-evaluation-committee) Artifact Evaluation · [AILA](http://ailasym.com/AILA2025/AILA2025.html) Symposium
-- **2024**: [MSR](https://2024.msrconf.org/committee/msr-2024-junior-pc-technical-papers---junior-program-committee) Junior PC, Technical Papers
+- **2027**: [ISSTA](https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee) (Research Papers), [FSE](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee) (Research Track), [ICSE](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee) (Research Track), [ICSE SEIP](https://conf.researchr.org/committee/icse-2027/icse-2027-seip-program-committee), [USENIX Security](https://www.usenix.org/conference/usenixsecurity27), [MSR](https://2027.msrconf.org/committee/msr-2027-mining-challenge-mining-challenge) (Mining Challenge)
+- **2026**: [ICSE](https://conf.researchr.org/committee/icse-2026/icse-2026-research-track-research-track) (Research Track), [ICSE SEIP](https://conf.researchr.org/committee/icse-2026/icse-2026-software-engineering-in-practice-software-engineering-in-practice), [FSE](https://conf.researchr.org/committee/fse-2026/fse-2026-research-papers-program-committee) (Research Track), [PLDI](https://pldi26.sigplan.org/committee/pldi-2026-src-program-committee) (Student Research Competition)
+- **2025**: [ICSE](https://conf.researchr.org/committee/icse-2025/icse-2025-shadow-research-track-program-committee-shadow-pc) (Shadow PC, Research Track), [PLDI](https://pldi25.sigplan.org/committee/pldi-2025-pldi-research-artifacts-artifact-evaluation-committee) (Artifact Evaluation), [AILA](http://ailasym.com/AILA2025/AILA2025.html)
+- **2024**: [MSR](https://2024.msrconf.org/committee/msr-2024-junior-pc-technical-papers---junior-program-committee) (Junior PC, Technical Papers)
 
 ### Journal Reviewer
 
@@ -195,8 +198,9 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 - [TBD](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6687317) (IEEE Transactions on Big Data)
 
 
-## Invited Talks
+## Talks
 
+- *2026.12*: "Neuro-Symbolic Indirect-Call Analysis under Opaque Pointers." [Singapore Programming Languages Summit 2026](https://sg-pl-summit.github.io/), A\*STAR, Singapore.
 - *2026.11*: "Neuro-Symbolic Indirect-Call Analysis under Opaque Pointers." Beihang University, Beijing, China.
 - *2026.10*: "GadgetHunter: Region-Based Neuro-Symbolic Detection of Java Deserialization Vulnerabilities." [Huang Danian Chaspark (黄大年茶思屋)](/images/HuangDanian_Chaspark_Talk_2026.png), Young Scholars Exchange on Intelligent Software Engineering, co-organized by Beihang University and Huawei, Beijing, China.
 - *2026.10*: "Testing Static Analyzers via Semantic-Preserving Mutators Learned from Real-World Refactoring Practice." East China Normal University, Shanghai, China.
