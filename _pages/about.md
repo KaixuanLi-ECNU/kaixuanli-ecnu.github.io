@@ -25,6 +25,7 @@ His research focuses on Software Quality Analysis and Assurance, in particular c
 
 ## News
 
+* <span class="news-date">2026.12</span> I was invited to serve on the Program Committee of ASE 2027 (Research Track). Welcome to submit your papers.
 * <span class="news-date">2026.12</span> I gave a talk on neuro-symbolic indirect-call analysis at the [Singapore Programming Languages Summit 2026](https://sg-pl-summit.github.io/) at A\*STAR, Singapore.
 * <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of MSR 2027 (Mining Challenge). Welcome to submit your papers.
 * <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of ISSTA 2027 (Research Papers). Welcome to submit your papers.
@@ -69,18 +70,6 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 - <a class="venue venue--preprint" href="https://arxiv.org/abs/2609.33547"><span>Preprint</span><span>2026</span></a> **Neuro-Symbolic Indirect-Call Analysis under Opaque Pointers**
   - **Kaixuan Li**, Bozhi Wu, Jian Zhang, Peixin Wang, Ting Su, and Yang Liu
   - *Preprint*, 2026 · [arXiv](https://arxiv.org/abs/2609.33547) · [Webpage](https://marklee131.github.io/Facet/)
-
-- <a class="venue venue--preprint" href="https://arxiv.org/abs/2510.10148"><span>Preprint</span><span>2025</span></a> **A Systematic Study on Generating Web Vulnerability Proof-of-Concepts Using Large Language Models**
-  - Mengyao Zhao, **Kaixuan Li**, Lyuye Zhang, Wenjing Dang, Chenggong Ding, Sen Chen, and Zheli Liu
-  - *Preprint*, 2025 · [arXiv](https://arxiv.org/abs/2510.10148)
-
-- <a class="venue venue--preprint" href="https://arxiv.org/abs/2510.18448"><span>Preprint</span><span>2025</span></a> **Real-World Usability of Vulnerability Proof-of-Concepts: A Comprehensive Study**
-  - Wenjing Dang, **Kaixuan Li**, Sen Chen, Zhenwei Zhuo, Lyuye Zhang, and Zheli Liu
-  - *Preprint*, 2025 · [arXiv](https://arxiv.org/abs/2510.18448)
-
-- <a class="venue venue--preprint" href="https://arxiv.org/abs/2506.18050"><span>Preprint</span><span>2025</span></a> **VFArchē: A Dual-Mode Framework for Locating Vulnerable Functions in Open-Source Software**
-  - Lyuye Zhang, Jian Zhang, **Kaixuan Li**, Chong Wang, Chengwei Liu, Jiahui Wu, Sen Chen, Yaowen Zheng, and Yang Liu
-  - *Preprint*, 2025 · [arXiv](https://arxiv.org/abs/2506.18050)
 
 ----
 
@@ -182,7 +171,7 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 
 ### Program Committee Member
 
-- **2027**: [ISSTA](https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee) (Research Papers), [FSE](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee) (Research Track), [ICSE](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee) (Research Track), [ICSE SEIP](https://conf.researchr.org/committee/icse-2027/icse-2027-seip-program-committee), [USENIX Security](https://www.usenix.org/conference/usenixsecurity27), [MSR](https://2027.msrconf.org/committee/msr-2027-mining-challenge-mining-challenge) (Mining Challenge)
+- **2027**: [ASE](https://conf.researchr.org/committee/ase-2027/ase-2027-research-track-program-committee) (Research Track), [ISSTA](https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee) (Research Papers), [FSE](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee) (Research Track), [ICSE](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee) (Research Track), [ICSE SEIP](https://conf.researchr.org/committee/icse-2027/icse-2027-seip-program-committee), [USENIX Security](https://www.usenix.org/conference/usenixsecurity27), [MSR](https://2027.msrconf.org/committee/msr-2027-mining-challenge-mining-challenge) (Mining Challenge)
 - **2026**: [ICSE](https://conf.researchr.org/committee/icse-2026/icse-2026-research-track-research-track) (Research Track), [ICSE SEIP](https://conf.researchr.org/committee/icse-2026/icse-2026-software-engineering-in-practice-software-engineering-in-practice), [FSE](https://conf.researchr.org/committee/fse-2026/fse-2026-research-papers-program-committee) (Research Track), [PLDI](https://pldi26.sigplan.org/committee/pldi-2026-src-program-committee) (Student Research Competition)
 - **2025**: [ICSE](https://conf.researchr.org/committee/icse-2025/icse-2025-shadow-research-track-program-committee-shadow-pc) (Shadow PC, Research Track), [PLDI](https://pldi25.sigplan.org/committee/pldi-2025-pldi-research-artifacts-artifact-evaluation-committee) (Artifact Evaluation), [AILA](http://ailasym.com/AILA2025/AILA2025.html)
 - **2024**: [MSR](https://2024.msrconf.org/committee/msr-2024-junior-pc-technical-papers---junior-program-committee) (Junior PC, Technical Papers)
