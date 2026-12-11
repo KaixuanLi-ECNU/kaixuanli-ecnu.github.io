@@ -30,15 +30,15 @@ His research focuses on Software Quality Analysis and Assurance, in particular c
 * <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of MSR 2027 (Mining Challenge). Welcome to submit your papers.
 * <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of ISSTA 2027 (Research Papers). Welcome to submit your papers.
 * <span class="news-date">2026.10</span> I was invited to serve on the Program Committee of ICSE 2027 (SEIP Track). Welcome to submit your papers.
+
+<details class="news-more" markdown="1">
+<summary>Show earlier news</summary>
+
 * <span class="news-date">2026.09</span> Our work on enhancing vulnerability PoC reports from multiple sources was accepted at IEEE TIFS.
 * <span class="news-date">2026.09</span> Our ISSTA 2026 paper on evidence-based C/C++ binary third-party library detection received an ACM SIGSOFT Distinguished Paper Award.
 * <span class="news-date">2026.09</span> My Ph.D. thesis was selected for the 2026 Doctoral Dissertation Incentive Program of the CCF Technical Committee on Software Engineering (TCSE).
 * <span class="news-date">2026.07</span> I was invited to serve on the Program Committee of USENIX Security 2027. Welcome to submit your papers.
 * <span class="news-date">2026.06</span> I received the Gemini Academic Program Award from Google Cloud.
-
-<details class="news-more" markdown="1">
-<summary>Show earlier news</summary>
-
 * <span class="news-date">2026.05</span> I was invited to serve on the Program Committee of FSE 2027 (Research Track). Welcome to submit your papers.
 * <span class="news-date">2026.04</span> Our work about evidence-based C/C++ binary third-party library detection was accepted at ISSTA 2026.
 * <span class="news-date">2026.02</span> I was invited to serve on the Program Committee of ICSE 2027 (Research Track). Welcome to submit your papers.
@@ -89,6 +89,7 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 - <a class="venue" href="https://dl.acm.org/doi/10.1145/3811034"><span>TOSEM</span><span>2026</span></a> **ARASH: Token-Efficient LLM-Assisted Crash Root Cause Analysis in Fuzz Driver Generation**
   - Maoyi Xie, **Kaixuan Li**\*, Jingquan Ge, Wei Ma, Yuqiang Sun, Ziqiao Kong, Cen Zhang, Dongge Liu, Oliver Chang, and Yang Liu
   - *ACM Transactions on Software Engineering and Methodology (TOSEM)*, 2026 · [ACM DL](https://dl.acm.org/doi/10.1145/3811034)
+  - ✨ *Invited to the [ICSE 2027 Journal-First track](https://conf.researchr.org/track/icse-2027/icse-2027-journal-first-papers).*
   - ✨ *Adopted in practice: parts integrated into [Google's OSS-Fuzz-Gen](https://github.com/google/oss-fuzz-gen).*
 
 - <a class="venue" href="https://dl.acm.org/doi/10.1145/3798272"><span>OOPSLA</span><span>2026</span></a> **Reframing Paths as Logic: Semantic Segmentation for Vulnerability Detection**

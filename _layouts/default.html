@@ -27,6 +27,12 @@ layout: compress
       </article>
     </div>
 
+    {% if page.url == "/" %}
+    <footer class="homepage-copyright">
+      <small>© {{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved.</small>
+    </footer>
+    {% endif %}
+
     {% include scripts.html %}
 
   </body>
