@@ -10,14 +10,14 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-[Kaixuan Li](https://kaixuanli-ecnu.github.io/) (The "X" in "Kaixuan" is pronounced like the "sh" in "shear") is a postdoctoral research fellow at the [Cyber Security Research Centre @ NTU (CYSREN)](https://www.ntu.edu.sg/cysren), [Nanyang Technological University](https://www.ntu.edu.sg/), working with [Prof. Yang Liu](https://personal.ntu.edu.sg/yangliu/). 
+[Kaixuan Li](https://kaixuanli-ecnu.github.io/)<button type="button" class="name-audio" data-src="/files/kaixuan-li-pronunciation.m4a" aria-label="Hear how to pronounce Kaixuan Li" title="Hear how to pronounce my name"></button> is a postdoctoral research fellow at the [Cyber Security Research Centre @ NTU (CYSREN)](https://www.ntu.edu.sg/cysren), [Nanyang Technological University](https://www.ntu.edu.sg/), working with [Prof. Yang Liu](https://personal.ntu.edu.sg/yangliu/). 
 He got his Ph.D. degree from the Software Engineering Institute at [East China Normal University (ECNU)](https://www.ecnu.edu.cn/), under the supervision of [Prof. Yixiang Chen](https://faculty.ecnu.edu.cn/_s43/cyx/main.psp). 
 Before that, he received a B.S. degree in Software Engineering from ECNU in 2020. 
 
 His research focuses on Software Quality Analysis and Assurance, in particular combining program analysis with neuro-symbolic reasoning and AI agents to advance vulnerability detection and exploitation. 
 
 <div class="callout" markdown="1">
-📢 **Openings:** We are looking for self-motivated students in AI-driven vulnerability discovery, exploitation, and program analysis, for both traditional software and AI agents. If you are interested in joining as a research assistant or visiting scholar, feel free to <span class="email-link email-link--text" data-u1="kaixuan" data-u2="li" data-h="ntu" data-t1="edu" data-t2="sg" role="button" tabindex="0" aria-label="Send email">drop me an email</span> with your CV.
+📢 **Openings:** Our group is looking for self-motivated students in AI-driven vulnerability discovery, exploitation, and program analysis, for both traditional software and AI agents. If you are interested in joining as a research assistant or visiting scholar, feel free to <span class="email-link email-link--text" data-u1="kaixuan" data-u2="li" data-h="ntu" data-t1="edu" data-t2="sg" role="button" tabindex="0" aria-label="Send email">drop me an email</span> with your CV.
 </div>
 
 💬 <span class="email-link" data-u1="kaixuan" data-u2="li" data-h="ntu" data-t1="edu" data-t2="sg" role="button" tabindex="0" aria-label="Send email"></span>
@@ -182,7 +182,7 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 
 ### Program Committee Member
 
-- **2027**: [ASE](https://conf.researchr.org/committee/ase-2027/ase-2027-research-track-program-committee) (Research Track), [ISSTA](https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee) (Research Papers), [FSE](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee) (Research Track), [ICSE](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee) (Research Track), [ICSE SEIP](https://conf.researchr.org/committee/icse-2027/icse-2027-seip-program-committee), [USENIX Security](https://www.usenix.org/conference/usenixsecurity27), [MSR](https://2027.msrconf.org/committee/msr-2027-mining-challenge-mining-challenge) (Mining Challenge)
+- **2027**: [ASE](https://conf.researchr.org/committee/ase-2027/ase-2027-research-track-program-committee) (Research Track), [ISSTA](https://conf.researchr.org/committee/issta-2027/issta-2027-research-papers-program-committee) (Research Papers), [FSE](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee) (Research Track), [ICSE](https://conf.researchr.org/committee/icse-2027/icse-2027-research-track-program-committee) (Research Track), [ICSE SEIP](https://conf.researchr.org/committee/icse-2027/icse-2027-seip-program-committee), [USENIX Security](https://www.usenix.org/conference/usenixsecurity27), [MSR](https://2027.msrconf.org/committee/msr-2027-mining-challenge-mining-challenge) (Mining Challenge), [LLM4Code](https://llm4code.github.io/pc/) (Workshop)
 - **2026**: [ICSE](https://conf.researchr.org/committee/icse-2026/icse-2026-research-track-research-track) (Research Track), [ICSE SEIP](https://conf.researchr.org/committee/icse-2026/icse-2026-software-engineering-in-practice-software-engineering-in-practice), [FSE](https://conf.researchr.org/committee/fse-2026/fse-2026-research-papers-program-committee) (Research Track), [PLDI](https://pldi26.sigplan.org/committee/pldi-2026-src-program-committee) (Student Research Competition)
 - **2025**: [ICSE](https://conf.researchr.org/committee/icse-2025/icse-2025-shadow-research-track-program-committee-shadow-pc) (Shadow PC, Research Track), [PLDI](https://pldi25.sigplan.org/committee/pldi-2025-pldi-research-artifacts-artifact-evaluation-committee) (Artifact Evaluation), [AILA](http://ailasym.com/AILA2025/AILA2025.html)
 - **2024**: [MSR](https://2024.msrconf.org/committee/msr-2024-junior-pc-technical-papers---junior-program-committee) (Junior PC, Technical Papers)
@@ -192,6 +192,7 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 - [TSE](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=32) (IEEE Transactions on Software Engineering)
 - [TOSEM](https://dl.acm.org/journal/tosem) (ACM Transactions on Software Engineering and Methodology)
 - [TDSC](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8858) (IEEE Transactions on Dependable and Secure Computing)
+- [TIFS](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206) (IEEE Transactions on Information Forensics and Security)
 - [EMSE](https://link.springer.com/journal/10664) (Springer Empirical Software Engineering)
 - [Cybersecurity](https://cybersecurity.springeropen.com/) (Springer Cybersecurity)
 - [FCS](https://link.springer.com/journal/11704) (Frontiers of Computer Science)
@@ -246,6 +247,35 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
         min-height: 140px;  /* reserve space so the footer does not jump when the map arrives */
     }
 
+    .name-audio {
+        display: inline-block;
+        width: 1.5em;
+        height: 1.5em;
+        margin: 0 0 0 0.15em;
+        padding: 0;
+        vertical-align: -0.35em;
+        color: inherit;
+        background: transparent;
+        border: 0;
+        border-radius: 4px;
+        cursor: pointer;
+        opacity: 0.7;
+    }
+    .name-audio::before {
+        content: "";
+        display: block;
+        width: 1em;
+        height: 1em;
+        margin: 0.25em;
+        background: currentColor;
+        -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13'/%3E%3C/svg%3E") center / contain no-repeat;
+        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 5 6 9H3v6h3l5 4z'/%3E%3Cpath d='M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13'/%3E%3C/svg%3E") center / contain no-repeat;
+    }
+    .name-audio:hover,
+    .name-audio:focus-visible { opacity: 1; }
+    .name-audio:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
+    @media print { .name-audio { display: none; } }
+
     .email-link {
         cursor: pointer;
         color: inherit;
@@ -268,6 +298,14 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 
 <script>
 (function () {
+    document.querySelectorAll('.name-audio').forEach(function (el) {
+        var clip;
+        el.addEventListener('click', function () {
+            if (!clip) clip = new Audio(el.getAttribute('data-src'));
+            clip.currentTime = 0;
+            clip.play();
+        });
+    });
     document.querySelectorAll('.email-link').forEach(function (el) {
         function open() {
             var u = el.getAttribute('data-u1') + '.' + el.getAttribute('data-u2');
