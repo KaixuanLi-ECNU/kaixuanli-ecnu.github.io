@@ -430,6 +430,7 @@ a.venue:focus {
   #clustrmaps-container {
     width: 160px !important;
     height: 120px !important;
+    min-height: 0 !important;
   }
 
   /* News entries: a touch tighter */

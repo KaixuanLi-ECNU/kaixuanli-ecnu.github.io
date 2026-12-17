@@ -25,15 +25,17 @@ His research focuses on Software Quality Analysis and Assurance, in particular c
 
 ## News
 
+* <span class="news-date">2026.12</span> Our briefing "Wrong Namespace, Right Compile: Breaking Linux Container Isolation" was accepted at [Black Hat Asia 2027](https://www.blackhat.com/asia-27/).
+* <span class="news-date">2026.12</span> Our paper *Venom* on kernel fuzzing for distributed file systems was accepted at [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27).
 * <span class="news-date">2026.12</span> I was invited to serve on the Program Committee of ASE 2027 (Research Track). Welcome to submit your papers.
 * <span class="news-date">2026.12</span> I gave a talk on neuro-symbolic indirect-call analysis at the [Singapore Programming Languages Summit 2026](https://sg-pl-summit.github.io/) at A\*STAR, Singapore.
 * <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of MSR 2027 (Mining Challenge). Welcome to submit your papers.
-* <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of ISSTA 2027 (Research Papers). Welcome to submit your papers.
-* <span class="news-date">2026.10</span> I was invited to serve on the Program Committee of ICSE 2027 (SEIP Track). Welcome to submit your papers.
 
 <details class="news-more" markdown="1">
 <summary>Show earlier news</summary>
 
+* <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of ISSTA 2027 (Research Papers). Welcome to submit your papers.
+* <span class="news-date">2026.10</span> I was invited to serve on the Program Committee of ICSE 2027 (SEIP Track). Welcome to submit your papers.
 * <span class="news-date">2026.09</span> Our work on enhancing vulnerability PoC reports from multiple sources was accepted at IEEE TIFS.
 * <span class="news-date">2026.09</span> Our ISSTA 2026 paper on evidence-based C/C++ binary third-party library detection received an ACM SIGSOFT Distinguished Paper Award.
 * <span class="news-date">2026.09</span> My Ph.D. thesis was selected for the 2026 Doctoral Dissertation Incentive Program of the CCF Technical Committee on Software Engineering (TCSE).
@@ -72,6 +74,14 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
   - *Preprint*, 2026 · [arXiv](https://arxiv.org/abs/2609.33547) · [Webpage](https://marklee131.github.io/Facet/)
 
 ----
+
+- <a class="venue" href="https://www.blackhat.com/asia-27/"><span>BlackHat Asia</span><span>2027</span></a> **Wrong Namespace, Right Compile: Breaking Linux Container Isolation**
+  - Maoyi Xie, **Kaixuan Li**, Jingquan Ge, and Yang Liu
+  - *Black Hat Asia 2027*, 2027 (to appear)
+
+- <a class="venue" href="https://www.usenix.org/conference/usenixsecurity27"><span>USENIX Security</span><span>2027</span></a> **Venom: Kernel Fuzzing of Distributed File Systems via Intra-Cluster Protocol Poisoning**
+  - Zong Cao, Tianshuo Han, Yeqi Fu, Zhengzi Xu, Viktor Schlegel, Yuqiang Sun, **Kaixuan Li**, Ziqiao Kong, and Yang Liu
+  - *36th USENIX Security Symposium*, 2027 (to appear)
 
 - <a class="venue" href="https://doi.org/10.1109/TIFS.2026.3744620"><span>TIFS</span><span>2026</span></a> **Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources**
   - Wenjing Dang, Lyuye Zhang, Lingxiao Wang, **Kaixuan Li**, Mengyao Zhao, Xiaohong Li, and Sen Chen
@@ -233,6 +243,7 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
         text-align: center; /* center the globe + counter */
         overflow: visible;  /* don't clip the visit count below the globe */
         display: block;
+        min-height: 140px;  /* reserve space so the footer does not jump when the map arrives */
     }
 
     .email-link {
@@ -284,16 +295,24 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
         loaded = true;
         var s = document.createElement('script');
         s.id = 'mapmyvisitors';
-        s.src = '//mapmyvisitors.com/map.js?d=UehLiYGaHc4lSjhoE2ZRtd1ai5QRmzMMGs8lN0e8Wo0&cl=ffffff&w=a';
+        s.async = true;
+        s.src = 'https://mapmyvisitors.com/map.js?d=UehLiYGaHc4lSjhoE2ZRtd1ai5QRmzMMGs8lN0e8Wo0&cl=ffffff&w=a';
         box.appendChild(s);
     }
+    // Load once the page itself is done and the browser is idle, so the map is
+    // ready before the reader reaches the bottom without competing with first paint.
+    function whenIdle() {
+        if ('requestIdleCallback' in window) requestIdleCallback(load, { timeout: 3000 });
+        else setTimeout(load, 1000);
+    }
+    if (document.readyState === 'complete') whenIdle();
+    else window.addEventListener('load', whenIdle);
+    // If the reader jumps to the bottom before that, start right away.
     if ('IntersectionObserver' in window) {
         var io = new IntersectionObserver(function (entries) {
             if (entries[0].isIntersecting) { io.disconnect(); load(); }
         }, { rootMargin: '600px' });
         io.observe(box);
-    } else {
-        load();
     }
 })();
 </script>
