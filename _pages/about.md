@@ -83,6 +83,10 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
   - Zong Cao, Tianshuo Han, Yeqi Fu, Zhengzi Xu, Viktor Schlegel, Yuqiang Sun, **Kaixuan Li**, Ziqiao Kong, and Yang Liu
   - *36th USENIX Security Symposium*, 2027 (to appear)
 
+- <a class="venue" href="https://conf.researchr.org/track/icse-2027/icse-2027-research-track"><span>ICSE</span><span>2027</span></a> **Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking**
+  - **Kaixuan Li** and Yixiang Chen
+  - *ACM/IEEE International Conference on Software Engineering (ICSE)*, 2027 (to appear)
+
 - <a class="venue" href="https://doi.org/10.1109/TIFS.2026.3744620"><span>TIFS</span><span>2026</span></a> **Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources**
   - Wenjing Dang, Lyuye Zhang, Lingxiao Wang, **Kaixuan Li**, Mengyao Zhao, Xiaohong Li, and Sen Chen
   - *IEEE Transactions on Information Forensics and Security (TIFS)*, 2026 · [DOI](https://doi.org/10.1109/TIFS.2026.3744620) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11740712)
