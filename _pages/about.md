@@ -25,15 +25,16 @@ His research focuses on Software Quality Analysis and Assurance, in particular c
 
 ## News
 
+* <span class="news-date">2026.12</span> Our paper on triangulating SAST false positives and rule defects through semantic consistency checking was accepted at [ICSE 2027](https://conf.researchr.org/track/icse-2027/icse-2027-research-track).
 * <span class="news-date">2026.12</span> Our briefing "Wrong Namespace, Right Compile: Breaking Linux Container Isolation" was accepted at [Black Hat Asia 2027](https://www.blackhat.com/asia-27/).
 * <span class="news-date">2026.12</span> Our paper *Venom* on kernel fuzzing for distributed file systems was accepted at [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27).
 * <span class="news-date">2026.12</span> I was invited to serve on the Program Committee of ASE 2027 (Research Track). Welcome to submit your papers.
 * <span class="news-date">2026.12</span> I gave a talk on neuro-symbolic indirect-call analysis at the [Singapore Programming Languages Summit 2026](https://sg-pl-summit.github.io/) at A\*STAR, Singapore.
-* <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of MSR 2027 (Mining Challenge). Welcome to submit your papers.
 
 <details class="news-more" markdown="1">
 <summary>Show earlier news</summary>
 
+* <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of MSR 2027 (Mining Challenge). Welcome to submit your papers.
 * <span class="news-date">2026.11</span> I was invited to serve on the Program Committee of ISSTA 2027 (Research Papers). Welcome to submit your papers.
 * <span class="news-date">2026.10</span> I was invited to serve on the Program Committee of ICSE 2027 (SEIP Track). Welcome to submit your papers.
 * <span class="news-date">2026.09</span> Our work on enhancing vulnerability PoC reports from multiple sources was accepted at IEEE TIFS.
@@ -219,6 +220,8 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 
 * [ACM SIGSOFT Distinguished Paper Award, ISSTA 2026](https://conf.researchr.org/details/issta-2026/issta-2026-research-papers/34/Beyond-Similarity-Scores-Evidence-Based-Third-Party-Library-Detection-for-C-C-Bina), 2026.
 * [Doctoral Dissertation Incentive Program, CCF Technical Committee on Software Engineering (TCSE)（中国计算机学会软件工程专业委员会博士学位论文激励计划）](/images/ChinaSoft2026_TCSE_Dissertation.jpg), 2026.
+* Lambda Research Grant Program, 2026.
+* ChatGPT for Academic Researchers from OpenAI, 2026.
 * Z.ai Cyber Security Partnership Program, 2026.
 * Gemini Academic Program Award from Google Cloud, 2026. (Project: *Reflective Cyber Reasoning*)
 * Shanghai Association of Artificial Intelligence (SAAI) Young Outstanding Paper Award（上海市人工智能学会青年科技论文奖）, 2026.
