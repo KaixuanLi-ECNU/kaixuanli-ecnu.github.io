@@ -86,7 +86,7 @@ Notation: * corresponding author (as marked in author list). [[Full list]](https
 
 - <a class="venue" href="https://conf.researchr.org/track/icse-2027/icse-2027-research-track"><span>ICSE</span><span>2027</span></a> **Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking**
   - **Kaixuan Li** and Yixiang Chen
-  - *ACM/IEEE International Conference on Software Engineering (ICSE)*, 2027 (to appear)
+  - *ACM/IEEE International Conference on Software Engineering (ICSE)*, 2027 (to appear) · [arXiv](https://arxiv.org/abs/2612.40696) · [Webpage](https://marklee131.github.io/TriGuard/)
 
 - <a class="venue" href="https://doi.org/10.1109/TIFS.2026.3744620"><span>TIFS</span><span>2026</span></a> **Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources**
   - Wenjing Dang, Lyuye Zhang, Lingxiao Wang, **Kaixuan Li**, Mengyao Zhao, Xiaohong Li, and Sen Chen
